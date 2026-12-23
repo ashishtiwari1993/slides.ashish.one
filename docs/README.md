@@ -8,3 +8,4 @@
 * [Elastic Agentic AI](https://slides.ashish.one/elastic-agentic-ai/)
 * [Agent Memory](https://slides.ashish.one/agent-memory/)
 * [Agentic Search Elastic](https://slides.ashish.one/agentic-search-elastic/)
+* [Elastic for BFSI India](https://slides.ashish.one/bfsi-pitch/)
